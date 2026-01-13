@@ -1,1 +1,4 @@
-"Kyle Adkerson" 
+Kyle Adkerson
+adkerson@oregonstate.edu
+blue
+The Cure
