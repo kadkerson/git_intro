@@ -1,1 +1,2 @@
-"Kyle Adkerson" 
+Kyle Adkerson
+adkerson@oregonstate.edu
